@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: radhe-decoration-api
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MONGO_URL
+        sync: false
+      - key: DB_NAME
+        value: radhe_decoration
+      - key: CORS_ORIGINS
+        sync: false
+      - key: APP_TZ
+        value: Asia/Kolkata
+      - key: CLERK_PUBLISHABLE_KEY
+        sync: false
+      - key: CLERK_SECRET_KEY
+        sync: false
+      - key: ADMIN_EMAIL
+        value: radhedecoration07@gmail.com
+      - key: EMERGENT_STORAGE_KEY
+        sync: false

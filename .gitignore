@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+__pycache__
+*.pyc
+.venv
+venv
+.DS_Store
+/tests/test-results/
